@@ -4,7 +4,7 @@
 
 # Himanshu Shekhar
 
-**Salesforce Architect & Developer · CTO, AQBEE Innovations**
+**Salesforce Technical Architect · 18x Certified (17 Salesforce + 1 AWS)**
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=18x+Certified+(17+Salesforce+%2B+1+AWS);3+AppExchange+Apps+Published;7%2B+Years+Building+Enterprise+Solutions;100%2B+Projects+Delivered;CPQ+%7C+Integrations+%7C+CTI+%7C+AppExchange" alt="Typing SVG" /></a>
 
@@ -38,7 +38,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="350"/>
 
-CTO & Salesforce Solution Architect at **AQBEE Innovations** with 7+ years on the Salesforce platform and 9 years in software. I specialize in complex integrations, AppExchange products, CPQ & Billing, and CTI implementations.
+Salesforce Technical Architect at **AQBEE Innovations** with 7+ years on the Salesforce platform and 9 years in software. I specialize in complex integrations, AppExchange products, CPQ & Billing, and CTI implementations.
 
 **What I Do:**
 - 🏗️ Design & build scalable Salesforce architectures
