@@ -4,7 +4,7 @@
 
 # Himanshu Shekhar
 
-**Salesforce Solution Architect & Developer**
+**Salesforce Architect & Developer · CTO, AQBEE Innovations**
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0A66C2&center=true&vCenter=true&width=600&lines=18x+Certified+(17+Salesforce+%2B+1+AWS);3+AppExchange+Apps+Published;7%2B+Years+Building+Enterprise+Solutions;100%2B+Projects+Delivered;CPQ+%7C+Integrations+%7C+CTI+%7C+AppExchange" alt="Typing SVG" /></a>
 
@@ -14,6 +14,12 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shekharh500/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himanshu@aqbee.com)
 [![Book Call](https://img.shields.io/badge/Book_Free_Call-10B981?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://himanshu-shekhar.com/meeting)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://himanshu-shekhar.com/profile/)
+[![Upwork](https://img.shields.io/badge/Upwork-Top_Rated_Plus-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/salesforcecertifiedexpert)
+[![Toptal](https://img.shields.io/badge/Toptal-204ECF?style=for-the-badge&logo=toptal&logoColor=white)](https://talent.toptal.com/resume/developers/himanshu-shekhar2)
+[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/shekharh500)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/shekharh500)
 
 <br/>
 
@@ -32,7 +38,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="350"/>
 
-Salesforce Solution Architect at **AQBEE Innovations** with 7+ years building enterprise solutions. I specialize in complex integrations, AppExchange products, CPQ & Billing, and CTI implementations.
+CTO & Salesforce Solution Architect at **AQBEE Innovations** with 7+ years on the Salesforce platform and 9 years in software. I specialize in complex integrations, AppExchange products, CPQ & Billing, and CTI implementations.
 
 **What I Do:**
 - 🏗️ Design & build scalable Salesforce architectures
@@ -101,7 +107,6 @@ Salesforce Solution Architect at **AQBEE Innovations** with 7+ years building en
 ![Microsoft Teams](https://img.shields.io/badge/Teams-6264A7?style=flat-square&logo=microsoftteams&logoColor=white)
 ![Zendesk](https://img.shields.io/badge/Zendesk-03363D?style=flat-square&logo=zendesk&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Asana](https://img.shields.io/badge/Asana-F06A6A?style=flat-square&logo=asana&logoColor=white)
 ![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=flat-square&logo=quickbooks&logoColor=white)
 ![NetSuite](https://img.shields.io/badge/NetSuite-1B4F72?style=flat-square&logoColor=white)
@@ -336,7 +341,7 @@ Auto-sync multiple ICS calendar feeds to Google Calendar with cleanup, color cod
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="2px"/>
 
-## Client Testimonials (15+ Reviews)
+## Client Testimonials (25+ five-star reviews on Upwork)
 
 <table>
 <tr>
@@ -389,7 +394,7 @@ Auto-sync multiple ICS calendar feeds to Google Calendar with cleanup, color cod
 </tr>
 </table>
 
-<p align="center"><b>...and 100+ more happy clients worldwide</b></p>
+<p align="center"><b>Every review is public on <a href="https://www.upwork.com/freelancers/salesforcecertifiedexpert">Upwork</a>: Top Rated Plus · 100% Job Success · 5.0 rating</b></p>
 
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="100%" height="2px"/>
 
