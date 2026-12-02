@@ -305,7 +305,7 @@ Auto-sync multiple ICS calendar feeds to Google Calendar with cleanup, color cod
 
 ## Career Journey
 
-![2024](https://img.shields.io/badge/2024--Present-Solution_Architect-00A1E0?style=for-the-badge) ![AQBEE](https://img.shields.io/badge/AQBEE_Innovations-000000?style=for-the-badge)
+![2024](https://img.shields.io/badge/2024--Present-Salesforce_Technical_Architect-00A1E0?style=for-the-badge) ![AQBEE](https://img.shields.io/badge/AQBEE_Innovations-000000?style=for-the-badge)
 > Enterprise integrations, AppExchange products & technical architecture
 
 ![2022](https://img.shields.io/badge/2022--2024-Technical_Lead-0A66C2?style=for-the-badge) ![Cloudsheer](https://img.shields.io/badge/Cloudsheer_Consulting-000000?style=for-the-badge)
@@ -319,6 +319,11 @@ Auto-sync multiple ICS calendar feeds to Google Calendar with cleanup, color cod
 
 ![2017](https://img.shields.io/badge/2017--2019-Java/C++_Developer-9C27B0?style=for-the-badge) ![NASSCOM](https://img.shields.io/badge/NASSCOM_/_NIIT-000000?style=for-the-badge)
 > System programming & software foundations
+
+## Education
+
+![B.Tech](https://img.shields.io/badge/2015--2019-B.Tech_Computer_Science-0A66C2?style=for-the-badge) ![IIMT](https://img.shields.io/badge/IIMT_Group_of_Colleges-000000?style=for-the-badge)
+> Dr. A.P.J. Abdul Kalam Technical University · Greater Noida, India
 
 ---
 
