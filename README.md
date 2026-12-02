@@ -38,7 +38,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="350"/>
 
-Salesforce Technical Architect at **AQBEE Innovations** with 7+ years on the Salesforce platform and 9 years in software. I specialize in complex integrations, AppExchange products, CPQ & Billing, and CTI implementations.
+Salesforce Technical Architect at **AQBEE Innovations** with 7+ years on the Salesforce platform and 10+ years in software. I specialize in complex integrations, AppExchange products, CPQ & Billing, and CTI implementations.
 
 **What I Do:**
 - 🏗️ Design & build scalable Salesforce architectures
@@ -319,6 +319,9 @@ Auto-sync multiple ICS calendar feeds to Google Calendar with cleanup, color cod
 
 ![2017](https://img.shields.io/badge/2017--2019-Java/C++_Developer-9C27B0?style=for-the-badge) ![NASSCOM](https://img.shields.io/badge/NASSCOM_/_NIIT-000000?style=for-the-badge)
 > System programming & software foundations
+
+![2016](https://img.shields.io/badge/2016-C_Developer-607D8B?style=for-the-badge) ![NIIT](https://img.shields.io/badge/NIIT_Limited-000000?style=for-the-badge)
+> First developer role: C programming and data structures
 
 ## Education
 
